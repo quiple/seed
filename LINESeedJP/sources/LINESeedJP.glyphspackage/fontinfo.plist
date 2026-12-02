@@ -15699,17 +15699,29 @@ instanceInterpolations = {
 "4470CA84-0F3B-5AE9-AA0C-9EAE761EEAD6" = 1;
 };
 name = Thin;
-properties = (
-{
-key = postscriptFontName;
-value = "LINESeedJP-Thin";
+weightClass = 100;
 },
 {
-key = postscriptFullName;
-value = "LINE Seed JP Thin";
-}
+axesValues = (
+200
 );
-weightClass = 100;
+instanceInterpolations = {
+"4470CA84-0F3B-5AE9-AA0C-9EAE761EEAD6" = 0.66667;
+"F1065ED3-0622-5C5A-B34C-11FBD0306DC6" = 0.33333;
+};
+name = ExtraLight;
+weightClass = 200;
+},
+{
+axesValues = (
+300
+);
+instanceInterpolations = {
+"4470CA84-0F3B-5AE9-AA0C-9EAE761EEAD6" = 0.33333;
+"F1065ED3-0622-5C5A-B34C-11FBD0306DC6" = 0.66667;
+};
+name = Light;
+weightClass = 300;
 },
 {
 axesValues = (
@@ -15719,16 +15731,28 @@ instanceInterpolations = {
 "F1065ED3-0622-5C5A-B34C-11FBD0306DC6" = 1;
 };
 name = Regular;
-properties = (
-{
-key = postscriptFontName;
-value = "LINESeedJP-Regular";
 },
 {
-key = postscriptFullName;
-value = "LINE Seed JP Regular";
-}
+axesValues = (
+500
 );
+instanceInterpolations = {
+"0EC78EC1-1AFC-57E4-92E6-5D9908623C21" = 0.33333;
+"F1065ED3-0622-5C5A-B34C-11FBD0306DC6" = 0.66667;
+};
+name = Medium;
+weightClass = 500;
+},
+{
+axesValues = (
+600
+);
+instanceInterpolations = {
+"0EC78EC1-1AFC-57E4-92E6-5D9908623C21" = 0.66667;
+"F1065ED3-0622-5C5A-B34C-11FBD0306DC6" = 0.33333;
+};
+name = SemiBold;
+weightClass = 600;
 },
 {
 axesValues = (
@@ -15739,16 +15763,6 @@ instanceInterpolations = {
 };
 isBold = 1;
 name = Bold;
-properties = (
-{
-key = postscriptFontName;
-value = "LINESeedJP-Bold";
-},
-{
-key = postscriptFullName;
-value = "LINE Seed JP Bold";
-}
-);
 weightClass = 700;
 },
 {
@@ -15759,16 +15773,6 @@ instanceInterpolations = {
 "B3BBBED0-C851-5725-8BBD-3F566A7AEAFB" = 1;
 };
 name = ExtraBold;
-properties = (
-{
-key = postscriptFontName;
-value = "LINESeedJP-ExtraBold";
-},
-{
-key = postscriptFullName;
-value = "LINE Seed JP ExtraBold";
-}
-);
 weightClass = 800;
 }
 );
