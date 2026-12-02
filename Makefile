@@ -2,11 +2,11 @@ CONFIG_FILES=\
 	LINESeedJP/sources/config.yaml
 METADATA_FILES=\
 	LINESeedJP/sources/METADATA.pb
-SOURCES=\
-	LINESeedJP/sources/LINESeedJP-Thin.glyphspackage \
-	LINESeedJP/sources/LINESeedJP-Regular.glyphspackage \
-	LINESeedJP/sources/LINESeedJP-Bold.glyphspackage \
-	LINESeedJP/sources/LINESeedJP-ExtraBold.glyphspackage
+PROJECT=LINESeedJP/sources/LINESeedJP.glyphspackage
+STATIC_SOURCES=LINESeedJP/sources/static_sources
+SOURCES=$(PROJECT)/fontinfo.plist $(PROJECT)/order.plist $(PROJECT)/glyphs \
+	$(wildcard $(PROJECT)/glyphs/*.glyph)
+SOURCE_SCRIPTS=scripts/migrate_masters.py scripts/outline_compatibility.py
 TTF_OUTPUTS=\
 	LINESeedJP/fonts/ttf
 FONTSPECTOR_CONFIG=fontspector.toml
@@ -21,7 +21,8 @@ build: build.stamp
 
 venv: venv/touchfile
 
-build.stamp: venv $(CONFIG_FILES) $(SOURCES)
+build.stamp: venv $(CONFIG_FILES) $(SOURCES) $(SOURCE_SCRIPTS)
+	venv/bin/python -B scripts/migrate_masters.py extract-static $(PROJECT) $(STATIC_SOURCES)
 	rm -rf LINESeedJP/fonts
 	(for config in $(CONFIG_FILES); do . venv/bin/activate; gftools builder $$config; done)  && touch build.stamp
 

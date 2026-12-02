@@ -37,6 +37,16 @@ If you want to build fonts manually on your own computer:
 
 The proof files and QA tests are also available automatically via GitHub Actions - look at https://line.github.io/seed.
 
+## Editing the Glyphs project
+
+Open `LINESeedJP/sources/LINESeedJP.glyphspackage` in Glyphs. The project contains Thin (100), Regular (400), Bold (700), and ExtraBold (800) on the Weight axis. The migration script subdivides Bézier segments and separates joined strokes with paired internal seams. It uses zero-area contours where a path has no corresponding outline. The original outlines are in the affected layers' backgrounds.
+
+`make build` extracts the four static build inputs from the project. The extraction restores each weight's original OpenType and kerning data. For layers with unchanged foreground and background outlines, it also restores the original point structure so existing static builds can be reproduced. A change to the foreground outline is picked up by the static build.
+
+The default build exports the four static designs. A variable release needs the weight-specific positioning and kerning data mapped to the Weight axis, along with visual review of the interpolated outlines.
+
+Run `venv/bin/python scripts/migrate_masters.py verify LINESeedJP/sources/LINESeedJP.glyphspackage` to check the four masters' contour and node types. To rerun the source migration, pass a directory containing the four original packages and a new output package to `scripts/migrate_masters.py migrate`.
+
 ## License
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.

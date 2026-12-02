@@ -1,0 +1,385 @@
+{
+glyphname = boxLightQuadrupleDashHorizontal.half.rotat;
+note = cid09285;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = (
+463,
+83
+);
+type = Stem;
+},
+{
+horizontal = 1;
+place = (
+630,
+83
+);
+type = Stem;
+},
+{
+horizontal = 1;
+place = (
+797,
+83
+);
+type = Stem;
+},
+{
+place = (
+483,
+34
+);
+type = Stem;
+}
+);
+layerId = "F1065ED3-0622-5C5A-B34C-11FBD0306DC6";
+shapes = (
+{
+closed = 1;
+nodes = (
+(517,463,l),
+(517,546,l),
+(483,546,l),
+(483,463,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(517,797,l),
+(517,880,l),
+(483,880,l),
+(483,797,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(517,630,l),
+(517,713,l),
+(483,713,l),
+(483,630,l)
+);
+}
+);
+vertWidth = 500;
+width = 1000;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(483,463,l),
+(517,463,l),
+(517,546,l),
+(483,546,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(483,797,l),
+(517,797,l),
+(517,880,l),
+(483,880,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(483,630,l),
+(517,630,l),
+(517,713,l),
+(483,713,l)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 486c4f28d1b6770e4a2fd0a4351728bc7758eb0585c91fc57db24cc96ffcff20;
+background = 5f981095b8d7c8e539b36aecbaf78b90fd34d9e1c070efadbe1534cf807e540b;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+463,
+83
+);
+type = Stem;
+},
+{
+horizontal = 1;
+place = (
+630,
+83
+);
+type = Stem;
+},
+{
+horizontal = 1;
+place = (
+797,
+83
+);
+type = Stem;
+},
+{
+place = (
+483,
+34
+);
+type = Stem;
+}
+);
+layerId = "4470CA84-0F3B-5AE9-AA0C-9EAE761EEAD6";
+shapes = (
+{
+closed = 1;
+nodes = (
+(517,463,l),
+(517,546,l),
+(483,546,l),
+(483,463,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(517,797,l),
+(517,880,l),
+(483,880,l),
+(483,797,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(517,630,l),
+(517,713,l),
+(483,713,l),
+(483,630,l)
+);
+}
+);
+vertWidth = 500;
+width = 1000;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(517,546,l),
+(483,546,l),
+(483,463,l),
+(517,463,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(517,713,l),
+(483,713,l),
+(483,630,l),
+(517,630,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(517,880,l),
+(483,880,l),
+(483,797,l),
+(517,797,l)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 486c4f28d1b6770e4a2fd0a4351728bc7758eb0585c91fc57db24cc96ffcff20;
+background = 7af70436f3221c5cf9c180786dd4fd9c35787bb40919dcfaf1349bd278818a48;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+463,
+83
+);
+type = Stem;
+},
+{
+horizontal = 1;
+place = (
+630,
+83
+);
+type = Stem;
+},
+{
+horizontal = 1;
+place = (
+797,
+83
+);
+type = Stem;
+},
+{
+place = (
+483,
+34
+);
+type = Stem;
+}
+);
+layerId = "0EC78EC1-1AFC-57E4-92E6-5D9908623C21";
+shapes = (
+{
+closed = 1;
+nodes = (
+(517,463,l),
+(517,546,l),
+(483,546,l),
+(483,463,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(517,797,l),
+(517,880,l),
+(483,880,l),
+(483,797,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(517,630,l),
+(517,713,l),
+(483,713,l),
+(483,630,l)
+);
+}
+);
+vertWidth = 500;
+width = 1000;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(483,546,l),
+(483,463,l),
+(517,463,l),
+(517,546,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(483,880,l),
+(483,797,l),
+(517,797,l),
+(517,880,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(483,713,l),
+(483,630,l),
+(517,630,l),
+(517,713,l)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 486c4f28d1b6770e4a2fd0a4351728bc7758eb0585c91fc57db24cc96ffcff20;
+background = 30166dd9ffbe9d21916fc8dd14311cb84cc281f31d60e756089d708c4d387c9c;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+463,
+83
+);
+type = Stem;
+},
+{
+horizontal = 1;
+place = (
+630,
+83
+);
+type = Stem;
+},
+{
+horizontal = 1;
+place = (
+797,
+83
+);
+type = Stem;
+},
+{
+place = (
+483,
+34
+);
+type = Stem;
+}
+);
+layerId = "B3BBBED0-C851-5725-8BBD-3F566A7AEAFB";
+shapes = (
+{
+closed = 1;
+nodes = (
+(517,463,l),
+(517,546,l),
+(483,546,l),
+(483,463,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(517,797,l),
+(517,880,l),
+(483,880,l),
+(483,797,l)
+);
+},
+{
+closed = 1;
+nodes = (
+(517,630,l),
+(517,713,l),
+(483,713,l),
+(483,630,l)
+);
+}
+);
+vertWidth = 500;
+width = 1000;
+}
+);
+}

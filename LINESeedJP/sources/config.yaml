@@ -1,8 +1,8 @@
 sources:
-  - LINESeedJP-Thin.glyphspackage
-  - LINESeedJP-Regular.glyphspackage
-  - LINESeedJP-Bold.glyphspackage
-  - LINESeedJP-ExtraBold.glyphspackage
+  - static_sources/LINESeedJP-Thin.glyphspackage
+  - static_sources/LINESeedJP-Regular.glyphspackage
+  - static_sources/LINESeedJP-Bold.glyphspackage
+  - static_sources/LINESeedJP-ExtraBold.glyphspackage
 familyName: LINE Seed JP
 autohintTTF: false
 autohintOTF: false

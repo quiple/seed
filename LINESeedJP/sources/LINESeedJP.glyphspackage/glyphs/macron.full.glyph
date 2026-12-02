@@ -1,0 +1,311 @@
+{
+glyphname = macron.full;
+note = cid00649;
+unicode = 65507;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = (
+880,
+67
+);
+type = Stem;
+},
+{
+place = (
+-10,
+1020
+);
+type = Stem;
+}
+);
+layerId = "F1065ED3-0622-5C5A-B34C-11FBD0306DC6";
+shapes = (
+{
+closed = 1;
+nodes = (
+(1010,943,o),
+(1006,947,o),
+(998,947,cs),
+(2,947,ls),
+(-6,947,o),
+(-10,943,o),
+(-10,935,cs),
+(-10,892,ls),
+(-10,884,o),
+(-6,880,o),
+(2,880,cs),
+(998,880,ls),
+(1006,880,o),
+(1010,884,o),
+(1010,892,cs),
+(1010,935,ls)
+);
+}
+);
+vertWidth = 1000;
+width = 1000;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(1010,935,ls),
+(1010,943,o),
+(1006,947,o),
+(998,947,cs),
+(2,947,ls),
+(-6,947,o),
+(-10,943,o),
+(-10,935,cs),
+(-10,892,ls),
+(-10,884,o),
+(-6,880,o),
+(2,880,cs),
+(998,880,ls),
+(1006,880,o),
+(1010,884,o),
+(1010,892,cs)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = a9b2063dd6ad5403d49d5c8ea543f8bee339054cc856d08022a598f6ce548a4f;
+background = 399945f674c00cc84661a0c0bb5838ee7bda1e8ce755a9be6be98b1c63e8e719;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+880,
+31
+);
+type = Stem;
+},
+{
+place = (
+-9,
+1018
+);
+type = Stem;
+}
+);
+layerId = "4470CA84-0F3B-5AE9-AA0C-9EAE761EEAD6";
+shapes = (
+{
+closed = 1;
+nodes = (
+(1009,908,o),
+(1006,911,o),
+(1000,911,cs),
+(0,911,ls),
+(-6,911,o),
+(-9,908,o),
+(-9,902,cs),
+(-9,889,ls),
+(-9,883,o),
+(-6,880,o),
+(0,880,cs),
+(1000,880,ls),
+(1006,880,o),
+(1009,883,o),
+(1009,889,cs),
+(1009,902,ls)
+);
+}
+);
+vertWidth = 1000;
+width = 1000;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(1000,880,ls),
+(1006,880,o),
+(1009,883,o),
+(1009,889,cs),
+(1009,902,ls),
+(1009,908,o),
+(1006,911,o),
+(1000,911,cs),
+(0,911,ls),
+(-6,911,o),
+(-9,908,o),
+(-9,902,cs),
+(-9,889,ls),
+(-9,883,o),
+(-6,880,o),
+(0,880,cs)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 2ac35584fbf7ffd5d00f7592dde1549b216f1f05a6c6ef8279d9960c3aecc64d;
+background = 136c1fb97b6334d3a6000780b1798094e83a75fa0309306cc4f61c7591cebd79;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+880,
+111
+);
+type = Stem;
+},
+{
+place = (
+-12,
+1024
+);
+type = Stem;
+}
+);
+layerId = "0EC78EC1-1AFC-57E4-92E6-5D9908623C21";
+shapes = (
+{
+closed = 1;
+nodes = (
+(1012,986,o),
+(1007,991,o),
+(998,991,cs),
+(2,991,ls),
+(-7,991,o),
+(-12,986,o),
+(-12,977,cs),
+(-12,894,ls),
+(-12,885,o),
+(-7,880,o),
+(2,880,cs),
+(998,880,ls),
+(1007,880,o),
+(1012,885,o),
+(1012,894,cs),
+(1012,977,ls)
+);
+}
+);
+vertWidth = 1000;
+width = 1000;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(-12,894,ls),
+(-12,885,o),
+(-7,880,o),
+(2,880,cs),
+(998,880,ls),
+(1007,880,o),
+(1012,885,o),
+(1012,894,cs),
+(1012,977,ls),
+(1012,986,o),
+(1007,991,o),
+(998,991,cs),
+(2,991,ls),
+(-7,991,o),
+(-12,986,o),
+(-12,977,cs)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 5ce83f7b9ee6575562cdbfdf27f48ebc0f594bf4f1441a303a3d50ffcba1a9cc;
+background = 1a64798044f1c3a254af7af441fb311004e28caf870846e732b527e9161aa704;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+880,
+130
+);
+type = Stem;
+},
+{
+place = (
+-20,
+1040
+);
+type = Stem;
+}
+);
+layerId = "B3BBBED0-C851-5725-8BBD-3F566A7AEAFB";
+shapes = (
+{
+closed = 1;
+nodes = (
+(1020,1002,o),
+(1012,1010,o),
+(1001,1010,cs),
+(-1,1010,ls),
+(-12,1010,o),
+(-20,1002,o),
+(-20,991,cs),
+(-20,899,ls),
+(-20,888,o),
+(-12,880,o),
+(-1,880,cs),
+(1001,880,ls),
+(1012,880,o),
+(1020,888,o),
+(1020,899,cs),
+(1020,991,ls)
+);
+}
+);
+vertWidth = 1000;
+width = 1000;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(-20,899,ls),
+(-20,888,o),
+(-12,880,o),
+(-1,880,cs),
+(1001,880,ls),
+(1012,880,o),
+(1020,888,o),
+(1020,899,cs),
+(1020,991,ls),
+(1020,1002,o),
+(1012,1010,o),
+(1001,1010,cs),
+(-1,1010,ls),
+(-12,1010,o),
+(-20,1002,o),
+(-20,991,cs)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 32470eff56136d94e51289ba4e02d75aac47de48d3e6b5db2130d4a9ffebf77b;
+background = 90f802541d546764377dbcc117bdc6e92d667f9a8d9004ef04ddf397863e0e4c;
+};
+};
+}
+);
+}

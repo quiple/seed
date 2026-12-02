@@ -1,0 +1,195 @@
+{
+glyphname = endash.half.rotat;
+note = cid09275;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = (
+380,
+500
+);
+type = Stem;
+},
+{
+place = (
+474,
+52
+);
+type = Stem;
+}
+);
+layerId = "F1065ED3-0622-5C5A-B34C-11FBD0306DC6";
+shapes = (
+{
+closed = 1;
+nodes = (
+(526,380,l),
+(526,880,l),
+(474,880,l),
+(474,380,l)
+);
+}
+);
+vertWidth = 500;
+width = 1000;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(474,380,l),
+(526,380,l),
+(526,880,l),
+(474,880,l)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = fe3ee11acc76c5ca2fcfde0ca38690a44bebb4f6d733f6f33f863691fe8b7d98;
+background = 4d1513c936f4071357b227448b42494f5917d15fa025de95d98c659eb215503d;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+380,
+500
+);
+type = Stem;
+},
+{
+place = (
+484,
+32
+);
+type = Stem;
+}
+);
+layerId = "4470CA84-0F3B-5AE9-AA0C-9EAE761EEAD6";
+shapes = (
+{
+closed = 1;
+nodes = (
+(516,380,l),
+(516,880,l),
+(484,880,l),
+(484,380,l)
+);
+}
+);
+vertWidth = 500;
+width = 1000;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(516,880,l),
+(484,880,l),
+(484,380,l),
+(516,380,l)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 3400b76de1a9dc689d6675d6ba7f89bb0b3e05e4b801a31b74014261980aa41c;
+background = bf7e7beed52226c4a30a215a8baab4cd75a25ff491db9ac96d700181257c4185;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+380,
+500
+);
+type = Stem;
+},
+{
+place = (
+447,
+106
+);
+type = Stem;
+}
+);
+layerId = "0EC78EC1-1AFC-57E4-92E6-5D9908623C21";
+shapes = (
+{
+closed = 1;
+nodes = (
+(553,380,l),
+(553,880,l),
+(447,880,l),
+(447,380,l)
+);
+}
+);
+vertWidth = 500;
+width = 1000;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(447,880,l),
+(447,380,l),
+(553,380,l),
+(553,880,l)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 59d1063286dca4b3b0ba89afc51140326e78645b0c185ec76d6d2d7dbb0e3987;
+background = d5b6f0a099a710d38be4dc088b4ac4ab8ba0ba51dcbff8ae76d19f4206809f4b;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+380,
+500
+);
+type = Stem;
+},
+{
+place = (
+423,
+153
+);
+type = Stem;
+}
+);
+layerId = "B3BBBED0-C851-5725-8BBD-3F566A7AEAFB";
+shapes = (
+{
+closed = 1;
+nodes = (
+(576,380,l),
+(576,880,l),
+(423,880,l),
+(423,380,l)
+);
+}
+);
+vertWidth = 500;
+width = 1000;
+}
+);
+}

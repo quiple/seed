@@ -1,0 +1,312 @@
+{
+color = 0;
+glyphname = macroncomb;
+note = cid00129;
+unicode = 772;
+layers = (
+{
+hints = (
+{
+horizontal = 1;
+place = (
+632,
+69
+);
+type = Stem;
+},
+{
+place = (
+80,
+284
+);
+type = Stem;
+}
+);
+layerId = "F1065ED3-0622-5C5A-B34C-11FBD0306DC6";
+shapes = (
+{
+closed = 1;
+nodes = (
+(84,701,o),
+(80,698,o),
+(80,689,cs),
+(80,644,ls),
+(80,636,o),
+(84,632,o),
+(92,632,cs),
+(352,632,ls),
+(360,632,o),
+(364,636,o),
+(364,644,cs),
+(364,689,ls),
+(364,698,o),
+(360,701,o),
+(352,701,cs),
+(92,701,ls)
+);
+}
+);
+vertWidth = 1000;
+width = 444;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(92,701,ls),
+(84,701,o),
+(80,698,o),
+(80,689,cs),
+(80,644,ls),
+(80,636,o),
+(84,632,o),
+(92,632,cs),
+(352,632,ls),
+(360,632,o),
+(364,636,o),
+(364,644,cs),
+(364,689,ls),
+(364,698,o),
+(360,701,o),
+(352,701,cs)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 341591befed84f1faefa7b84e05ec34ddcb3f484806255f20a55aaf60cf844c5;
+background = fa53a6e64efb9a72dae2928ebf8200c0004c3fd93a111acdcbde6bbaaee99c57;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+644,
+31
+);
+type = Stem;
+},
+{
+place = (
+89,
+242
+);
+type = Stem;
+}
+);
+layerId = "4470CA84-0F3B-5AE9-AA0C-9EAE761EEAD6";
+shapes = (
+{
+closed = 1;
+nodes = (
+(92,675,o),
+(89,672,o),
+(89,667,cs),
+(89,652,ls),
+(89,647,o),
+(92,644,o),
+(97,644,cs),
+(323,644,ls),
+(328,644,o),
+(331,647,o),
+(331,652,cs),
+(331,667,ls),
+(331,672,o),
+(328,675,o),
+(323,675,cs),
+(97,675,ls)
+);
+}
+);
+vertWidth = 1000;
+width = 420;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(97,675,ls),
+(92,675,o),
+(89,672,o),
+(89,667,cs),
+(89,652,ls),
+(89,647,o),
+(92,644,o),
+(97,644,cs),
+(323,644,ls),
+(328,644,o),
+(331,647,o),
+(331,652,cs),
+(331,667,ls),
+(331,672,o),
+(328,675,o),
+(323,675,cs)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 6562836e39b4e36c120ba58b0eb25b330adcd1b6c5d04e827a0bb7a22f2210d2;
+background = 42166249c9bc2160cbde5d3b3e86a2350a79a280dac8374089f740af2b2ecd5f;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+633,
+106
+);
+type = Stem;
+},
+{
+place = (
+70,
+334
+);
+type = Stem;
+}
+);
+layerId = "0EC78EC1-1AFC-57E4-92E6-5D9908623C21";
+shapes = (
+{
+closed = 1;
+nodes = (
+(75,739,o),
+(70,734,o),
+(70,725,cs),
+(70,647,ls),
+(70,638,o),
+(75,633,o),
+(84,633,cs),
+(390,633,ls),
+(399,633,o),
+(404,638,o),
+(404,647,cs),
+(404,725,ls),
+(404,734,o),
+(399,739,o),
+(390,739,cs),
+(84,739,ls)
+);
+}
+);
+vertWidth = 1000;
+width = 473;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(84,739,ls),
+(75,739,o),
+(70,734,o),
+(70,725,cs),
+(70,647,ls),
+(70,638,o),
+(75,633,o),
+(84,633,cs),
+(390,633,ls),
+(399,633,o),
+(404,638,o),
+(404,647,cs),
+(404,725,ls),
+(404,734,o),
+(399,739,o),
+(390,739,cs)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 032bfc50c663b9ba6e903e5963a3c6738be2d7e725f56b151961597accc87076;
+background = e778d1af6d873979d3c71c506902aad5076047eaed6fd1fef7e7a7a59a8dd9ed;
+};
+};
+},
+{
+hints = (
+{
+horizontal = 1;
+place = (
+642,
+143
+);
+type = Stem;
+},
+{
+place = (
+60,
+380
+);
+type = Stem;
+}
+);
+layerId = "B3BBBED0-C851-5725-8BBD-3F566A7AEAFB";
+shapes = (
+{
+closed = 1;
+nodes = (
+(66,785,o),
+(60,779,o),
+(60,767,cs),
+(60,660,ls),
+(60,648,o),
+(66,642,o),
+(78,642,cs),
+(422,642,ls),
+(434,642,o),
+(440,648,o),
+(440,660,cs),
+(440,767,ls),
+(440,779,o),
+(434,785,o),
+(422,785,cs),
+(78,785,ls)
+);
+}
+);
+vertWidth = 1000;
+width = 500;
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(78,785,ls),
+(66,785,o),
+(60,779,o),
+(60,767,cs),
+(60,660,ls),
+(60,648,o),
+(66,642,o),
+(78,642,cs),
+(422,642,ls),
+(434,642,o),
+(440,648,o),
+(440,660,cs),
+(440,767,ls),
+(440,779,o),
+(434,785,o),
+(422,785,cs)
+);
+}
+);
+};
+userData = {
+com.line.seed.originalOutline = {
+foreground = 593351449a0289a6f0afcb838a429ad6d3ffc125d7c25aa045f5c702b9e9a84c;
+background = 711337254772f8141b3b7bb1e8388070bf8d57411638d0ac0e1e9155a4df7589;
+};
+};
+}
+);
+}

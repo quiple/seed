@@ -3,6 +3,7 @@ venv
 build.stamp
 proof
 fonts
+__pycache__/
 node_modules
 package-lock.json
 package.json
@@ -22,3 +23,4 @@ LINESeedJP/sources/.ninja_log
 LINESeedJP/sources/build.ninja
 *.ufo.json
 LINESeedJP/sources/instance_ufos
+LINESeedJP/sources/static_sources/
