@@ -1,31 +1,39 @@
 {
 glyphname = boxRightLightAndLeftUpHeavy;
-note = cid07536;
-unicode = 9529;
 layers = (
 {
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(545,363,l),
+(1000,363,l),
+(1000,397,l),
+(545,397,l),
+(545,880,l),
+(455,880,l),
+(455,425,l),
+(0,425,l),
+(0,335,l),
+(545,335,l)
+);
+}
+);
+};
 hints = (
 {
 horizontal = 1;
-place = (
-363,
-34
-);
+place = (363,34);
 type = Stem;
 },
 {
-place = (
-455,
-90
-);
+place = (455,90);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (
-335,
-90
-);
+place = (335,90);
 type = Stem;
 }
 );
@@ -47,57 +55,48 @@ nodes = (
 );
 }
 );
+userData = {
+com.line.seed.originalOutline = {
+background = 9bdd3c41f4726cda495745c86cb7deaf2a0caae26ed95dea882b69b3ae6467ce;
+foreground = 53d303ca48ba244be810172030121dedde3c07bbbd475e3a4c7316efd83d4722;
+};
+};
 vertWidth = 1000;
 width = 1000;
+},
+{
 background = {
 shapes = (
 {
 closed = 1;
 nodes = (
+(455,425,l),
+(0,425,l),
+(0,335,l),
+(545,335,l),
 (545,363,l),
 (1000,363,l),
 (1000,397,l),
 (545,397,l),
 (545,880,l),
-(455,880,l),
-(455,425,l),
-(0,425,l),
-(0,335,l),
-(545,335,l)
+(455,880,l)
 );
 }
 );
 };
-userData = {
-com.line.seed.originalOutline = {
-foreground = 53d303ca48ba244be810172030121dedde3c07bbbd475e3a4c7316efd83d4722;
-background = 9bdd3c41f4726cda495745c86cb7deaf2a0caae26ed95dea882b69b3ae6467ce;
-};
-};
-},
-{
 hints = (
 {
 horizontal = 1;
-place = (
-335,
-90
-);
+place = (335,90);
 type = Stem;
 },
 {
-place = (
-455,
-90
-);
+place = (455,90);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (
-363,
-34
-);
+place = (363,34);
 type = Stem;
 }
 );
@@ -119,15 +118,21 @@ nodes = (
 );
 }
 );
+userData = {
+com.line.seed.originalOutline = {
+background = e1ceea6526ff7b5e2ad7444a148c3c8343d613fd8d9ccc59931a118f81463cf8;
+foreground = 53d303ca48ba244be810172030121dedde3c07bbbd475e3a4c7316efd83d4722;
+};
+};
 vertWidth = 1000;
 width = 1000;
+},
+{
 background = {
 shapes = (
 {
 closed = 1;
 nodes = (
-(455,425,l),
-(0,425,l),
 (0,335,l),
 (545,335,l),
 (545,363,l),
@@ -135,41 +140,26 @@ nodes = (
 (1000,397,l),
 (545,397,l),
 (545,880,l),
-(455,880,l)
+(455,880,l),
+(455,425,l),
+(0,425,l)
 );
 }
 );
 };
-userData = {
-com.line.seed.originalOutline = {
-foreground = 53d303ca48ba244be810172030121dedde3c07bbbd475e3a4c7316efd83d4722;
-background = e1ceea6526ff7b5e2ad7444a148c3c8343d613fd8d9ccc59931a118f81463cf8;
-};
-};
-},
-{
 hints = (
 {
 horizontal = 1;
-place = (
-335,
-90
-);
+place = (335,90);
 type = Stem;
 },
 {
-place = (
-455,
-90
-);
+place = (455,90);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (
-363,
-34
-);
+place = (363,34);
 type = Stem;
 }
 );
@@ -191,8 +181,16 @@ nodes = (
 );
 }
 );
+userData = {
+com.line.seed.originalOutline = {
+background = 73115745a5e54df7a182d00aed1c1d3dc19a3f53fb87f4b38c658057913743ee;
+foreground = 53d303ca48ba244be810172030121dedde3c07bbbd475e3a4c7316efd83d4722;
+};
+};
 vertWidth = 1000;
 width = 1000;
+},
+{
 background = {
 shapes = (
 {
@@ -212,36 +210,19 @@ nodes = (
 }
 );
 };
-userData = {
-com.line.seed.originalOutline = {
-foreground = 53d303ca48ba244be810172030121dedde3c07bbbd475e3a4c7316efd83d4722;
-background = 73115745a5e54df7a182d00aed1c1d3dc19a3f53fb87f4b38c658057913743ee;
-};
-};
-},
-{
 hints = (
 {
 horizontal = 1;
-place = (
-335,
-90
-);
+place = (335,90);
 type = Stem;
 },
 {
-place = (
-455,
-90
-);
+place = (455,90);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (
-363,
-34
-);
+place = (363,34);
 type = Stem;
 }
 );
@@ -263,33 +244,16 @@ nodes = (
 );
 }
 );
-vertWidth = 1000;
-width = 1000;
-background = {
-shapes = (
-{
-closed = 1;
-nodes = (
-(0,335,l),
-(545,335,l),
-(545,363,l),
-(1000,363,l),
-(1000,397,l),
-(545,397,l),
-(545,880,l),
-(455,880,l),
-(455,425,l),
-(0,425,l)
-);
-}
-);
-};
 userData = {
 com.line.seed.originalOutline = {
-foreground = 53d303ca48ba244be810172030121dedde3c07bbbd475e3a4c7316efd83d4722;
 background = 73115745a5e54df7a182d00aed1c1d3dc19a3f53fb87f4b38c658057913743ee;
+foreground = 53d303ca48ba244be810172030121dedde3c07bbbd475e3a4c7316efd83d4722;
 };
 };
+vertWidth = 1000;
+width = 1000;
 }
 );
+note = cid07536;
+unicode = 9529;
 }

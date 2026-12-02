@@ -1,23 +1,27 @@
 {
 glyphname = lowerRightBlackTriangle;
-note = cid08255;
-unicode = 9698;
 layers = (
 {
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(0,-120,l),
+(1000,-120,l),
+(1000,880,l)
+);
+}
+);
+};
 hints = (
 {
 horizontal = 1;
-place = (
--120,
-1000
-);
+place = (-120,1000);
 type = Stem;
 },
 {
-place = (
-0,
-1000
-);
+place = (0,1000);
 type = Stem;
 }
 );
@@ -32,42 +36,24 @@ nodes = (
 );
 }
 );
-vertWidth = 1000;
-width = 1000;
-background = {
-shapes = (
-{
-closed = 1;
-nodes = (
-(0,-120,l),
-(1000,-120,l),
-(1000,880,l)
-);
-}
-);
-};
 userData = {
 com.line.seed.originalOutline = {
-foreground = 3243ef93f344163a7d668a14debcb6400a13c3cef51d91a361df418c4b2d3ba3;
 background = 14634dbd6c9a8476e97136aece615d3a4346a7c83c1f9493d6b09688f5a4677a;
+foreground = 3243ef93f344163a7d668a14debcb6400a13c3cef51d91a361df418c4b2d3ba3;
 };
 };
+vertWidth = 1000;
+width = 1000;
 },
 {
 hints = (
 {
 horizontal = 1;
-place = (
--120,
-1000
-);
+place = (-120,1000);
 type = Stem;
 },
 {
-place = (
-0,
-1000
-);
+place = (0,1000);
 type = Stem;
 }
 );
@@ -86,20 +72,26 @@ vertWidth = 1000;
 width = 1000;
 },
 {
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(1000,880,l),
+(0,-119,l),
+(1000,-120,l)
+);
+}
+);
+};
 hints = (
 {
 horizontal = 1;
-place = (
--120,
-1000
-);
+place = (-120,1000);
 type = Stem;
 },
 {
-place = (
-0,
-1000
-);
+place = (0,1000);
 type = Stem;
 }
 );
@@ -114,42 +106,24 @@ nodes = (
 );
 }
 );
-vertWidth = 1000;
-width = 1000;
-background = {
-shapes = (
-{
-closed = 1;
-nodes = (
-(1000,880,l),
-(0,-119,l),
-(1000,-120,l)
-);
-}
-);
-};
 userData = {
 com.line.seed.originalOutline = {
-foreground = 696a693208f42e7191ebe9444e007a695958b4e756796c608fc48dfeb50b4ae2;
 background = 6bec8c43c2ae9eeb9957d8c216c5e50fa8d1467e5e2a1842247d31cb7d643e0d;
+foreground = 696a693208f42e7191ebe9444e007a695958b4e756796c608fc48dfeb50b4ae2;
 };
 };
+vertWidth = 1000;
+width = 1000;
 },
 {
 hints = (
 {
 horizontal = 1;
-place = (
--120,
-1000
-);
+place = (-120,1000);
 type = Stem;
 },
 {
-place = (
-0,
-1000
-);
+place = (0,1000);
 type = Stem;
 }
 );
@@ -168,4 +142,6 @@ vertWidth = 1000;
 width = 1000;
 }
 );
+note = cid08255;
+unicode = 9698;
 }

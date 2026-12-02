@@ -1,6 +1,5 @@
 {
 glyphname = "space-kata.half.rotat";
-note = cid09084;
 layers = (
 {
 layerId = "F1065ED3-0622-5C5A-B34C-11FBD0306DC6";
@@ -23,4 +22,5 @@ vertWidth = 500;
 width = 1000;
 }
 );
+note = cid09084;
 }

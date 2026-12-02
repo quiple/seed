@@ -1,10 +1,5 @@
 {
 glyphname = space;
-note = cid00001;
-unicode = (
-32,
-160
-);
 layers = (
 {
 layerId = "F1065ED3-0622-5C5A-B34C-11FBD0306DC6";
@@ -27,4 +22,6 @@ vertWidth = 1000;
 width = 345;
 }
 );
+note = cid00001;
+unicode = (32,160);
 }

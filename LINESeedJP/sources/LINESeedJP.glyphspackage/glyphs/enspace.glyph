@@ -1,7 +1,5 @@
 {
 glyphname = enspace;
-note = cid00231;
-unicode = 8194;
 layers = (
 {
 layerId = "F1065ED3-0622-5C5A-B34C-11FBD0306DC6";
@@ -24,4 +22,6 @@ vertWidth = 1000;
 width = 500;
 }
 );
+note = cid00231;
+unicode = 8194;
 }

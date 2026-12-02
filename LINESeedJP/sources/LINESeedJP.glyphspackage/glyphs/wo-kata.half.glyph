@@ -1,40 +1,51 @@
 {
 glyphname = "wo-kata.half";
-note = cid00332;
-unicode = 65382;
 layers = (
 {
+background = {
+shapes = (
+{
+closed = 1;
+nodes = (
+(111,-52,l),
+(335,34,o),
+(430,285,o),
+(442,740,c),
+(77,740,l),
+(77,673,l),
+(377,677,l),
+(373,603,o),
+(368,539,o),
+(359,476,c),
+(82,476,l),
+(82,413,l),
+(349,413,l),
+(306,188,o),
+(219,50,o),
+(64,-2,c)
+);
+}
+);
+};
 hints = (
 {
 horizontal = 1;
-place = (
--2,
-21
-);
+place = (-2,21);
 target = up;
 type = BottomGhost;
 },
 {
 horizontal = 1;
-place = (
-413,
-63
-);
+place = (413,63);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (
-675,
-65
-);
+place = (675,65);
 type = Stem;
 },
 {
-place = (
-377,
-65
-);
+place = (377,65);
 type = Stem;
 }
 );
@@ -62,72 +73,60 @@ nodes = (
 );
 }
 );
+userData = {
+com.line.seed.originalOutline = {
+background = 86dafbd604a58f8f519627a94da2ce8f614d3ccaa8f1eafe2e9960424feb8a6a;
+foreground = fabee3351418b4182aaf8439bb381beddfd5896d6cd9091fa3168b28a027002d;
+};
+};
 vertWidth = 1000;
 width = 500;
+},
+{
 background = {
 shapes = (
 {
 closed = 1;
 nodes = (
-(111,-52,l),
-(335,34,o),
-(430,285,o),
-(442,740,c),
-(77,740,l),
-(77,673,l),
-(377,677,l),
-(373,603,o),
-(368,539,o),
-(359,476,c),
-(82,476,l),
-(82,413,l),
-(349,413,l),
-(306,188,o),
-(219,50,o),
-(64,-2,c)
+(110,-40,l),
+(317,41,o),
+(419,280,o),
+(433,729,c),
+(84,729,l),
+(84,691,l),
+(394,694,l),
+(389,606,o),
+(384,538,o),
+(374,466,c),
+(91,466,l),
+(91,430,l),
+(369,430,l),
+(323,183,o),
+(235,44,o),
+(80,-14,c)
 );
 }
 );
 };
-userData = {
-com.line.seed.originalOutline = {
-foreground = fabee3351418b4182aaf8439bb381beddfd5896d6cd9091fa3168b28a027002d;
-background = 86dafbd604a58f8f519627a94da2ce8f614d3ccaa8f1eafe2e9960424feb8a6a;
-};
-};
-},
-{
 hints = (
 {
 horizontal = 1;
-place = (
--14,
-21
-);
+place = (-14,21);
 target = up;
 type = BottomGhost;
 },
 {
 horizontal = 1;
-place = (
-430,
-36
-);
+place = (430,36);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (
-692.5,
-36.5
-);
+place = (692.5,36.5);
 type = Stem;
 },
 {
-place = (
-394,
-39
-);
+place = (394,39);
 type = Stem;
 }
 );
@@ -155,63 +154,54 @@ nodes = (
 );
 }
 );
+userData = {
+com.line.seed.originalOutline = {
+background = 73ecd8a8563d54e98564036cffee8c68e42d9ff791ab1cfaba22173e7d42c9f2;
+foreground = f6019d962a9bd4feb1f2318f85d0060add1305e04e2d84b76647d5098fd47c3a;
+};
+};
 vertWidth = 1000;
 width = 500;
+},
+{
 background = {
 shapes = (
 {
 closed = 1;
 nodes = (
-(110,-40,l),
-(317,41,o),
-(419,280,o),
-(433,729,c),
-(84,729,l),
-(84,691,l),
-(394,694,l),
-(389,606,o),
-(384,538,o),
-(374,466,c),
-(91,466,l),
-(91,430,l),
-(369,430,l),
-(323,183,o),
-(235,44,o),
-(80,-14,c)
+(120,-74,l),
+(375,31,o),
+(447,311,o),
+(455,760,c),
+(69,760,l),
+(69,624,l),
+(333,631,l),
+(332,586,o),
+(330,539,o),
+(324,492,c),
+(71,492,l),
+(71,360,l),
+(300,360,l),
+(264,219,o),
+(190,96,o),
+(54,47,c)
 );
 }
 );
 };
-userData = {
-com.line.seed.originalOutline = {
-foreground = f6019d962a9bd4feb1f2318f85d0060add1305e04e2d84b76647d5098fd47c3a;
-background = 73ecd8a8563d54e98564036cffee8c68e42d9ff791ab1cfaba22173e7d42c9f2;
-};
-};
-},
-{
 hints = (
 {
 horizontal = 1;
-place = (
-360,
-132
-);
+place = (360,132);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (
-627.5,
-132.5
-);
+place = (627.5,132.5);
 type = Stem;
 },
 {
-place = (
-333,
-122
-);
+place = (333,122);
 type = Stem;
 }
 );
@@ -239,63 +229,54 @@ nodes = (
 );
 }
 );
+userData = {
+com.line.seed.originalOutline = {
+background = e2dff7236c49d7232f5f8a4f4d031356ccbc548b88353307b7bd2df974661c66;
+foreground = 9e93c9da24324f99df12b3b702273b087830ac6f3f91160005472cb86d8ad7a5;
+};
+};
 vertWidth = 1000;
 width = 500;
+},
+{
 background = {
 shapes = (
 {
 closed = 1;
 nodes = (
-(120,-74,l),
-(375,31,o),
-(447,311,o),
-(455,760,c),
-(69,760,l),
-(69,624,l),
-(333,631,l),
-(332,586,o),
-(330,539,o),
-(324,492,c),
-(71,492,l),
-(71,360,l),
-(300,360,l),
-(264,219,o),
-(190,96,o),
-(54,47,c)
+(56,765,l),
+(56,596,l),
+(308,601,l),
+(308,565,o),
+(308,535,o),
+(301,499,c),
+(57,499,l),
+(57,336,l),
+(272,336,l),
+(241,223,o),
+(157,112,o),
+(34,63,c),
+(124,-82,l),
+(401,45,o),
+(465,331,o),
+(468,765,c)
 );
 }
 );
 };
-userData = {
-com.line.seed.originalOutline = {
-foreground = 9e93c9da24324f99df12b3b702273b087830ac6f3f91160005472cb86d8ad7a5;
-background = e2dff7236c49d7232f5f8a4f4d031356ccbc548b88353307b7bd2df974661c66;
-};
-};
-},
-{
 hints = (
 {
 horizontal = 1;
-place = (
-336,
-163
-);
+place = (336,163);
 type = Stem;
 },
 {
 horizontal = 1;
-place = (
-598.5,
-166.5
-);
+place = (598.5,166.5);
 type = Stem;
 },
 {
-place = (
-308,
-160
-);
+place = (308,160);
 type = Stem;
 }
 );
@@ -323,39 +304,16 @@ nodes = (
 );
 }
 );
-vertWidth = 1000;
-width = 500;
-background = {
-shapes = (
-{
-closed = 1;
-nodes = (
-(56,765,l),
-(56,596,l),
-(308,601,l),
-(308,565,o),
-(308,535,o),
-(301,499,c),
-(57,499,l),
-(57,336,l),
-(272,336,l),
-(241,223,o),
-(157,112,o),
-(34,63,c),
-(124,-82,l),
-(401,45,o),
-(465,331,o),
-(468,765,c)
-);
-}
-);
-};
 userData = {
 com.line.seed.originalOutline = {
-foreground = 9bdba28bf65dd6e249a49c94d7790611fdd1fb800b41f1e259c88c2f399ee64b;
 background = 05df5245e25505017d8620fb0d4d75a013e4cef4d2125ab2ddafdd0e37268779;
+foreground = 9bdba28bf65dd6e249a49c94d7790611fdd1fb800b41f1e259c88c2f399ee64b;
 };
 };
+vertWidth = 1000;
+width = 500;
 }
 );
+note = cid00332;
+unicode = 65382;
 }
