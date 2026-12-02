@@ -12,10 +12,14 @@ import openstep_plist
 
 from outline_compatibility import compatible_shapes, outline_signature
 
+# Keep Regular first during glyph matching. Sort the editor's master list
+# after matching so its display order does not affect outline correspondence.
 WEIGHTS = {"Regular": 400, "Thin": 100, "Bold": 700, "ExtraBold": 800}
 DIRECTIONS = ("kerningLTR", "kerningVertical")
 MASTER_DATA = "com.line.seed.staticSource"
 OUTLINE_DATA = "com.line.seed.originalOutline"
+MASTER_ICON = "Master Icon Glyph Name"
+VARIABLE_ORIGIN = "Variable Font Origin"
 GENERATED_MARKER = ".line-seed-static-sources"
 MASTER_FIELDS = {"fontMaster", "instances", *DIRECTIONS}
 RECORD_KEYS = {
@@ -174,6 +178,25 @@ def prepare_font(infos):
     return font
 
 
+def without_parameter(parameters, name):
+    return [parameter for parameter in parameters if parameter["name"] != name]
+
+
+def configure_master_display(font):
+    masters = font["fontMaster"]
+    masters.sort(key=lambda master: master["axesValues"])
+    for master in masters:
+        master["customParameters"] = [
+            *without_parameter(master["customParameters"], MASTER_ICON),
+            {"name": MASTER_ICON, "value": master["name"][0]},
+        ]
+    regular = next(master for master in masters if master["name"] == "Regular")
+    font["customParameters"] = [
+        *without_parameter(font["customParameters"], VARIABLE_ORIGIN),
+        {"name": VARIABLE_ORIGIN, "value": regular["id"]},
+    ]
+
+
 def merge_glyph(glyphs, masters):
     shared = glyph_fields(glyphs[0])
     if any(glyph["glyphname"] != shared["glyphname"] for glyph in glyphs):
@@ -212,8 +235,10 @@ def extract_font(font, master, instance):
     metadata = master["userData"][MASTER_DATA]
     source_id = metadata["originalId"]
     shared = {key: value for key, value in font.items() if key not in {*MASTER_FIELDS, "axes"}}
+    shared["customParameters"] = without_parameter(shared["customParameters"], VARIABLE_ORIGIN)
     info = restore_font_info(shared, metadata["font"])
     original_master = {key: value for key, value in master.items() if key not in {"axesValues", "userData"}}
+    original_master["customParameters"] = without_parameter(master["customParameters"], MASTER_ICON)
     original_master["id"] = source_id
     original_master["name"] = metadata["originalName"]
     if metadata.get("omitStemValues") and not any(original_master.get("stemValues", [])):
@@ -298,6 +323,7 @@ def migrate(sources, output):
             if index % 1000 == 0:
                 print(f"Processed {index:,}/{len(files):,} glyphs", flush=True)
 
+        configure_master_display(font)
         write(package / "fontinfo.plist", font)
         shutil.copyfile(originals["Regular"] / "order.plist", package / "order.plist")
         loaded = read(package / "fontinfo.plist")

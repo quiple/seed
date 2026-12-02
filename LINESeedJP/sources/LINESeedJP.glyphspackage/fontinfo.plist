@@ -9308,6 +9308,10 @@ cid25824,
 {
 name = "Use Typo Metrics";
 value = 1;
+},
+{
+name = "Variable Font Origin";
+value = "F1065ED3-0622-5C5A-B34C-11FBD0306DC6";
 }
 );
 date = "2024-09-11 20:21:02 +0000";
@@ -13439,213 +13443,6 @@ value = -168;
 },
 {
 name = strikeoutPosition;
-value = 305;
-},
-{
-name = strikeoutSize;
-value = 76;
-},
-{
-name = underlinePosition;
-value = -186;
-},
-{
-name = underlineThickness;
-value = 76;
-},
-{
-name = "Alignment Zones";
-value = (
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-},
-{
-pos = 1660;
-size = 46;
-}
-);
-}
-);
-id = "F1065ED3-0622-5C5A-B34C-11FBD0306DC6";
-metricValues = (
-{
-pos = 880;
-},
-{
-pos = 751;
-},
-{
-pos = 509;
-},
-{
-over = -20;
-},
-{
-pos = -120;
-},
-{}
-);
-name = Regular;
-stemValues = (
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90,
-34,
-61,
-70,
-73,
-90
-);
-axesValues = (
-400
-);
-userData = {
-com.line.seed.staticSource = {
-originalId = m01;
-originalName = Regular;
-font = {
-set = {};
-remove = ();
-records = {};
-};
-glyphs = {};
-};
-};
-},
-{
-customParameters = (
-{
-name = typoAscender;
-value = 932;
-},
-{
-name = typoDescender;
-value = -168;
-},
-{
-name = typoLineGap;
-value = 0;
-},
-{
-name = winAscent;
-value = 1026;
-},
-{
-name = winDescent;
-value = 317;
-},
-{
-name = hheaAscender;
-value = 932;
-},
-{
-name = hheaDescender;
-value = -168;
-},
-{
-name = strikeoutPosition;
 value = 303;
 },
 {
@@ -13716,6 +13513,10 @@ pos = -243;
 size = -11;
 }
 );
+},
+{
+name = "Master Icon Glyph Name";
+value = T;
 }
 );
 id = "4470CA84-0F3B-5AE9-AA0C-9EAE761EEAD6";
@@ -14542,6 +14343,217 @@ stemValues = (
 {
 customParameters = (
 {
+name = typoAscender;
+value = 932;
+},
+{
+name = typoDescender;
+value = -168;
+},
+{
+name = typoLineGap;
+value = 0;
+},
+{
+name = winAscent;
+value = 1026;
+},
+{
+name = winDescent;
+value = 317;
+},
+{
+name = hheaAscender;
+value = 932;
+},
+{
+name = hheaDescender;
+value = -168;
+},
+{
+name = strikeoutPosition;
+value = 305;
+},
+{
+name = strikeoutSize;
+value = 76;
+},
+{
+name = underlinePosition;
+value = -186;
+},
+{
+name = underlineThickness;
+value = 76;
+},
+{
+name = "Alignment Zones";
+value = (
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+},
+{
+pos = 1660;
+size = 46;
+}
+);
+},
+{
+name = "Master Icon Glyph Name";
+value = R;
+}
+);
+id = "F1065ED3-0622-5C5A-B34C-11FBD0306DC6";
+metricValues = (
+{
+pos = 880;
+},
+{
+pos = 751;
+},
+{
+pos = 509;
+},
+{
+over = -20;
+},
+{
+pos = -120;
+},
+{}
+);
+name = Regular;
+stemValues = (
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90,
+34,
+61,
+70,
+73,
+90
+);
+axesValues = (
+400
+);
+userData = {
+com.line.seed.staticSource = {
+originalId = m01;
+originalName = Regular;
+font = {
+set = {};
+remove = ();
+records = {};
+};
+glyphs = {};
+};
+};
+},
+{
+customParameters = (
+{
 name = strikeoutPosition;
 value = 314;
 },
@@ -14693,6 +14705,10 @@ value = 932;
 {
 name = hheaDescender;
 value = -168;
+},
+{
+name = "Master Icon Glyph Name";
+value = B;
 }
 );
 iconName = Bold;
@@ -15293,6 +15309,10 @@ pos = -284;
 size = -11;
 }
 );
+},
+{
+name = "Master Icon Glyph Name";
+value = E;
 }
 );
 id = "B3BBBED0-C851-5725-8BBD-3F566A7AEAFB";
